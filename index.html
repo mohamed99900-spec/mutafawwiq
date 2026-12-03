@@ -1,0 +1,683 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>متفوق | مذاكرة الثانوي بالذكاء الاصطناعي</title><meta name="theme-color" content="#070b14"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="متفوق"><meta name="description" content="متفوق: مدرّس ذكاء اصطناعي بالعامية المصرية، تدريب بتصحيح فوري، وامتحانات تجريبية لطلبة الثانوي."><link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItmF2KrZgdmI2YIiLCAic2hvcnRfbmFtZSI6ICLZhdiq2YHZiNmCIiwgImxhbmciOiAiYXIiLCAiZGlyIjogInJ0bCIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjMDcwYjE0IiwgInRoZW1lX2NvbG9yIjogIiMwNzBiMTQiLCAic3RhcnRfdXJsIjogIi4iLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCNGJXeHVjejBpYUhSMGNEb3ZMM2QzZHk1M015NXZjbWN2TWpBd01DOXpkbWNpSUhacFpYZENiM2c5SWpBZ01DQTBPQ0EwT0NJK1BHUmxabk0rUEd4cGJtVmhja2R5WVdScFpXNTBJR2xrUFNKbklpQjRNVDBpTUNJZ2VURTlJakFpSUhneVBTSXhJaUI1TWowaU1TSStQSE4wYjNBZ2IyWm1jMlYwUFNJd0lpQnpkRzl3TFdOdmJHOXlQU0lqWm1abE1qbGhJaTgrUEhOMGIzQWdiMlptYzJWMFBTSXhJaUJ6ZEc5d0xXTnZiRzl5UFNJalpqQmhPVE5pSWk4K1BDOXNhVzVsWVhKSGNtRmthV1Z1ZEQ0OEwyUmxabk0rUEhKbFkzUWdkMmxrZEdnOUlqUTRJaUJvWldsbmFIUTlJalE0SWlCeWVEMGlNVFFpSUdacGJHdzlJblZ5YkNnalp5a2lMejQ4Y0dGMGFDQmtQU0pOTWpRZ09Xd3pMallnT0M0eUlEZ3VPUzQ0TFRZdU55QTFMamtnTWlBNExqZE1NalFnTWpoc0xUY3VPQ0EwTGpZZ01pMDRMamN0Tmk0M0xUVXVPU0E0TGprdExqaDZJaUJtYVd4c1BTSWpNV0V4TWpBMElpOCtQQzl6ZG1jKyIsICJzaXplcyI6ICJhbnkiLCAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwgInB1cnBvc2UiOiAiYW55In1dfQ=="><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZlMjlhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjBhOTNiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMjQgOWwzLjYgOC4yIDguOS44LTYuNyA1LjkgMiA4LjdMMjQgMjhsLTcuOCA0LjYgMi04LjctNi43LTUuOSA4LjktLjh6IiBmaWxsPSIjMWExMjA0Ii8+PC9zdmc+"><link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZlMjlhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjBhOTNiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMjQgOWwzLjYgOC4yIDguOS44LTYuNyA1LjkgMiA4LjdMMjQgMjhsLTcuOCA0LjYgMi04LjctNi43LTUuOSA4LjktLjh6IiBmaWxsPSIjMWExMjA0Ii8+PC9zdmc+"><style>:root{--bg:#070b14;--bg2:#0c1220;--sf:#111a2e;--sf2:#16213a;--bd:rgba(255,255,255,.08);--tx:#eef2ff;--mu:#9aa6c3;--gold:#f5c76b;--gold2:#f0a93b;--teal:#2dd4bf;--ok:#34d399;--no:#f87171;--warn:#fbbf24;--r:18px;--font:"Noto Sans Arabic","Segoe UI","Tahoma","Geist",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body,#root{margin:0;min-height:100%;background:var(--bg)}
+body{font-family:var(--font);color:var(--tx);direction:rtl;line-height:1.6;font-size:15px}
+#app{position:relative;background:radial-gradient(900px 500px at 85% -10%,rgba(245,199,107,.10),transparent 60%),radial-gradient(800px 500px at 0% 10%,rgba(45,212,191,.08),transparent 60%),var(--bg)}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3,h4,p{margin:0}
+a{color:var(--gold);cursor:pointer;text-decoration:none}
+.muted{color:var(--mu)}.tiny{font-size:12px;color:var(--mu);margin-top:10px}.c{text-align:center;margin-inline:auto}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.mt{margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:14px;font-weight:700;border:1px solid transparent;transition:transform .15s,box-shadow .2s,background .2s;min-height:44px}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1204;box-shadow:0 8px 28px rgba(240,169,59,.28)}
+.btn.gold:hover{box-shadow:0 10px 34px rgba(240,169,59,.42)}
+.btn.ghost{background:rgba(255,255,255,.04);border-color:var(--bd);color:var(--tx)}.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn.lg{padding:15px 28px;font-size:17px;border-radius:16px}.btn.sm{padding:7px 14px;font-size:13px;min-height:36px;border-radius:11px}.btn.w{width:100%;margin-top:10px}
+.chip{display:inline-block;padding:3px 12px;border-radius:99px;font-size:12px;font-weight:700;background:rgba(255,255,255,.07);border:1px solid var(--bd);color:#cdd6f4}
+.chip.gold{background:rgba(245,199,107,.12);border-color:rgba(245,199,107,.35);color:var(--gold)}.chip.g{background:rgba(52,211,153,.12);color:var(--ok);border-color:rgba(52,211,153,.35)}.chip.y{background:rgba(251,191,36,.12);color:var(--warn);border-color:rgba(251,191,36,.35)}.chip.r{background:rgba(248,113,113,.12);color:var(--no);border-color:rgba(248,113,113,.35)}.chip.sm{font-size:11px;padding:2px 9px}
+.lg{display:inline-flex;font-size:30px;line-height:0}.lg.big{font-size:56px}.lg svg{display:block}
+.brandrow{display:flex;align-items:center;gap:10px}.brandrow b{font-size:20px;letter-spacing:.2px;background:linear-gradient(135deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gt{background:linear-gradient(135deg,var(--gold),#ffd98a 50%,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot{padding:26px 16px 30px;text-align:center;color:var(--mu);font-size:12px}.credit{margin-top:8px;color:#e8d3a1;font-weight:700;font-size:13px}
+/* landing */
+.land{max-width:1080px;margin:0 auto;padding:0 18px}
+.lhead{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.lhead .lg{font-size:36px}.lbtns{display:flex;gap:8px}
+.hero{text-align:center;padding:30px 0 20px}
+.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.2;margin:16px 0 14px;font-weight:800}
+.sub{max-width:640px;margin:0 auto 24px;color:var(--mu);font-size:clamp(15px,2.4vw,18px)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.trust{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:18px 0 30px;color:var(--mu);font-size:13px}
+.mock{max-width:560px;margin:0 auto;background:linear-gradient(180deg,var(--sf2),var(--sf));border:1px solid var(--bd);border-radius:22px;padding:16px;text-align:start;box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(245,199,107,.08)}
+.mockbar{display:flex;gap:6px;margin-bottom:12px}.mockbar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.15)}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:50px 0}
+.fcard{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:20px;transition:transform .2s,border-color .2s}.fcard:hover{transform:translateY(-4px);border-color:rgba(245,199,107,.35)}
+.fi{font-size:28px;margin-bottom:8px}.fcard h3{margin-bottom:6px;font-size:17px}.fcard p{color:var(--mu);font-size:14px}
+.subs,.how{text-align:center;margin:44px 0}.subs h2,.how h2{font-size:26px;margin-bottom:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.pill{padding:8px 16px;border-radius:99px;background:var(--sf);border:1px solid var(--bd);font-weight:600}.pill.soft{opacity:.7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:22px}.steps div{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:18px}.steps b{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1204;margin-bottom:8px}
+.honest{max-width:720px;margin:30px auto;padding:18px 22px;border:1px dashed rgba(245,199,107,.35);border-radius:var(--r);background:rgba(245,199,107,.05)}.honest h3{color:var(--gold);margin-bottom:6px}.honest p{color:var(--mu);font-size:14px}
+/* auth */
+.authwrap{display:flex;align-items:flex-start;justify-content:center;padding:36px 16px 40px}
+.authcard{width:100%;max-width:440px;background:linear-gradient(180deg,var(--sf2),var(--sf));border:1px solid var(--bd);border-radius:24px;padding:26px 22px;box-shadow:0 30px 90px rgba(0,0,0,.55)}.authcard.wide{max-width:560px}
+.authcard h2{text-align:center;margin:10px 0 4px;font-size:24px}.authcard .muted.c{margin-bottom:14px}
+.back{display:block;color:var(--mu);font-weight:600;padding:4px 0;min-height:36px}
+label{display:block;font-weight:600;font-size:13px;color:#cdd6f4;margin:12px 0 0}label input,label select{display:block;width:100%;margin-top:6px}
+input,select,textarea{background:var(--bg2);border:1px solid var(--bd);border-radius:13px;padding:12px 14px;outline:none;min-height:46px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:rgba(245,199,107,.6);box-shadow:0 0 0 3px rgba(245,199,107,.12)}
+.lbl{font-weight:600;font-size:13px;color:#cdd6f4;margin:14px 0 8px}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gcard{padding:14px 6px;border-radius:15px;background:var(--bg2);border:1.5px solid var(--bd);display:flex;flex-direction:column;align-items:center;gap:2px;transition:.15s}.gcard b{font-size:19px}.gcard small{color:var(--mu)}
+.gcard.on{border-color:var(--gold);background:rgba(245,199,107,.1);box-shadow:0 0 0 3px rgba(245,199,107,.12)}
+.err{color:var(--no);min-height:20px;font-size:13px;margin-top:8px}
+.swap{text-align:center;margin-top:14px;color:var(--mu)}
+.note{margin:16px 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--bd);color:#cdd6f4;font-size:13.5px}.note.soft{color:var(--mu)}.note.warn{background:rgba(251,191,36,.08);border-color:rgba(251,191,36,.3);color:#f6dd9c}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chips.scroll{flex-wrap:nowrap;overflow-x:auto;margin:0;padding-bottom:6px;scrollbar-width:none}.chips.scroll::-webkit-scrollbar{display:none}
+.pillb{padding:8px 15px;border-radius:99px;background:var(--bg2);border:1px solid var(--bd);white-space:nowrap;font-weight:600;font-size:14px;transition:.15s;min-height:40px}.pillb.on{background:rgba(245,199,107,.14);border-color:var(--gold);color:var(--gold)}
+/* shell */
+.shell{max-width:1080px;margin:0 auto;padding:0 14px}
+.top{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:14px 0;position:relative}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--sf);border:1px solid var(--bd);padding:5px;border-radius:16px;grid-column:1/-1;order:3}.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:12px;color:var(--mu);font-weight:700;font-size:14px;white-space:nowrap;min-height:42px}.tab.on{background:linear-gradient(135deg,rgba(245,199,107,.2),rgba(245,199,107,.08));color:var(--gold);box-shadow:inset 0 0 0 1px rgba(245,199,107,.3)}
+.usr{justify-self:end}.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#3b82f6);font-weight:800;font-size:17px;color:#04121a}
+@media(min-width:820px){.top{grid-template-columns:auto 1fr auto}.tabs{grid-column:auto;order:0;justify-self:center}}
+.main{padding:8px 0 10px;min-height:420px}
+.h{font-size:24px;margin:6px 0 4px}.sec{margin:26px 0 12px;font-size:17px}
+.hello h2{font-size:26px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:16px;text-align:center}.kpi b{display:block;font-size:26px;color:var(--gold)}.kpi span{color:var(--mu);font-size:12.5px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,rgba(245,199,107,.13),rgba(45,212,191,.08));border:1px solid rgba(245,199,107,.3);border-radius:22px;padding:20px}.next h3{margin:8px 0 2px;font-size:20px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.scard{text-align:start;background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;transition:.2s;border-top:3px solid var(--c)}.scard:hover{transform:translateY(-3px);background:var(--sf2)}.si{font-size:26px}.scard small{color:var(--mu)}
+.scard .bar{flex:none}.bar{height:7px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;flex:1}.bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .5s}.bar i.g{background:var(--ok)}.bar i.y{background:var(--warn)}.bar i.r{background:var(--no)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:26px}.tip{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.tip p{color:var(--mu);font-size:13.5px}
+/* chat */
+.chatwrap{display:flex;flex-direction:column}
+.chatbar{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
+.chatbar select{width:auto;min-height:36px;padding:6px 12px;font-size:13px}
+.chatbox{height:540px;overflow-y:auto;background:var(--bg2);border:1px solid var(--bd);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth}
+@media(max-width:640px){.chatbox{height:460px;padding:12px}}
+.msg{display:flex;gap:10px;align-items:flex-start}.msg.u{justify-content:flex-start}
+.av{flex:0 0 34px;font-size:34px;line-height:0;margin-top:2px}
+.bub{max-width:86%;padding:11px 15px;border-radius:18px;overflow-wrap:anywhere}
+.bub.u{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1204;font-weight:600;border-end-start-radius:6px}
+.bub.a{background:var(--sf2);border:1px solid var(--bd);border-start-start-radius:6px}.bub.a.err{border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.08)}
+.bub p{margin:0 0 4px}.bub .sp{height:6px}.bub ul,.bub ol{margin:4px 0;padding-inline-start:22px}.bub h4{margin:6px 0 2px;color:var(--gold)}
+.bub code{background:rgba(0,0,0,.35);padding:1px 6px;border-radius:6px;font-family:ui-monospace,Menlo,monospace;font-size:13px}.bub pre{background:#05080f;border:1px solid var(--bd);border-radius:12px;padding:12px;overflow-x:auto;direction:ltr;text-align:left;margin:8px 0}.bub pre code{background:none;padding:0}
+.via{margin-top:6px;font-size:11px;color:var(--mu)}
+.typing{display:flex;align-items:center;gap:8px;color:var(--mu)}
+.dots{display:inline-flex;gap:4px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:bl 1.2s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}@keyframes bl{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.empty{margin:auto;text-align:center;padding:10px}.empty h3{margin:10px 0 4px}.ex{display:flex;flex-direction:column;gap:8px;margin-top:14px;align-items:center}.exb{max-width:100%;padding:10px 16px;border-radius:14px;background:var(--sf);border:1px solid var(--bd);text-align:start;font-size:14px}.exb:hover{border-color:var(--gold)}
+.composer{display:flex;gap:10px;align-items:flex-end;margin-top:10px}.composer textarea{resize:none;max-height:140px;line-height:1.5}
+.send{flex:0 0 50px;height:50px;border-radius:15px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1204;font-size:18px;font-weight:800;transform:scaleX(-1)}.send:disabled{opacity:.6}
+/* practice */
+.subjblock{margin:22px 0}.subjblock h3{margin-bottom:10px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.lcard{text-align:start;background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:9px;transition:.2s}.lcard:hover{transform:translateY(-3px);border-color:rgba(245,199,107,.4)}.lcard.mine{border-color:rgba(245,199,107,.45);background:linear-gradient(180deg,rgba(245,199,107,.07),var(--sf))}
+.lt{font-weight:700}.lm{display:flex;gap:10px;align-items:center;color:var(--mu);font-size:12.5px}.lcard small{color:var(--mu)}
+.exc{border-top:3px solid var(--c)}
+.qwrap{max-width:720px;margin:0 auto}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0 10px}
+.prog{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:16px}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .4s}
+.qcard{background:linear-gradient(180deg,var(--sf2),var(--sf));border:1px solid var(--bd);border-radius:22px;padding:22px}.qcard h3{font-size:19px;line-height:1.8;margin-bottom:16px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:start;padding:13px 14px;border-radius:15px;background:var(--bg2);border:1.5px solid var(--bd);transition:.15s;min-height:50px}.opt:not(:disabled):hover{border-color:var(--gold);background:rgba(245,199,107,.06)}
+.ol{flex:0 0 30px;height:30px;border-radius:50%;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.opt.right{border-color:var(--ok);background:rgba(52,211,153,.12)}.opt.right .ol{background:var(--ok);color:#04130c}
+.opt.wrong{border-color:var(--no);background:rgba(248,113,113,.12)}.opt.wrong .ol{background:var(--no);color:#1a0606}
+.opt.sel{border-color:var(--gold);background:rgba(245,199,107,.12)}.opt.sel .ol{background:var(--gold);color:#1a1204}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px;border-radius:15px}.fb p{margin:6px 0 12px;color:#d5dcf2;font-size:14px}.fb.ok{background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3)}.fb.no{background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.3)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px;padding:4px 14px;border-radius:99px;background:var(--sf);border:1px solid var(--bd);direction:ltr}.timer.low{color:var(--no);border-color:var(--no)}
+.dots2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.dd{width:36px;height:36px;border-radius:10px;background:var(--bg2);border:1px solid var(--bd);font-weight:700;font-size:13px}.dd.done{background:rgba(245,199,107,.15);border-color:rgba(245,199,107,.4)}.dd.cur{outline:2px solid var(--gold)}
+.report{max-width:760px;margin:0 auto}.rhead{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:10px 0 6px}
+.ring{--p:0;width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),rgba(255,255,255,.08) 0);position:relative}.ring::before{content:'';position:absolute;inset:9px;background:var(--bg);border-radius:50%}.ring b{position:relative;font-size:26px}.ring.y{background:conic-gradient(var(--warn) calc(var(--p)*1%),rgba(255,255,255,.08) 0)}.ring.r{background:conic-gradient(var(--no) calc(var(--p)*1%),rgba(255,255,255,.08) 0)}
+.lrow{display:flex;align-items:center;gap:12px;margin:10px 0}.lrow>span:first-child{flex:0 0 38%;font-size:14px}.lrow b{flex:0 0 44px;text-align:end;font-size:14px}
+.wrongc{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:10px 0}.wrongc p{margin:6px 0;font-size:14px}.bad{color:var(--no)}.good{color:var(--ok)}
+.hrow{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 14px;background:var(--sf);border:1px solid var(--bd);border-radius:14px;margin:8px 0;flex-wrap:wrap}.hrow small{color:var(--mu)}
+/* plan */
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:20px;padding:18px;margin:14px 0}.card h3{margin-bottom:8px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.day{background:var(--sf);border:1px solid var(--bd);border-radius:18px;padding:14px;margin:12px 0}.day.today{border-color:rgba(245,199,107,.5);box-shadow:0 0 0 3px rgba(245,199,107,.08)}.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.pi{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--bd)}.pi .pt{flex:1}.pi.done .pt{opacity:.5;text-decoration:line-through}
+.ck{width:28px;height:28px;border-radius:9px;border:2px solid var(--mu);color:#04130c;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 28px}.pi.done .ck{background:var(--ok);border-color:var(--ok)}
+/* premium */
+.prem{max-width:760px;margin:0 auto}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 6px}
+.plan{position:relative;background:var(--sf);border:1px solid var(--bd);border-radius:22px;padding:22px}.plan.best{border-color:rgba(245,199,107,.55);background:linear-gradient(180deg,rgba(245,199,107,.1),var(--sf));box-shadow:0 14px 50px rgba(245,199,107,.1)}
+.ribbon{position:absolute;top:-11px;inset-inline-end:18px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1204;font-weight:800;font-size:12px;padding:3px 12px;border-radius:99px}
+.pr{margin:8px 0 12px;color:var(--mu)}.pr b{font-size:34px;color:var(--gold)}.plan ul{margin:0;padding-inline-start:20px;color:#d5dcf2;font-size:14px}
+.how2{padding-inline-start:20px;margin:6px 0}.how2 li{margin:12px 0}
+.wallet{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px;background:var(--bg2);border:1px dashed rgba(245,199,107,.5);border-radius:14px;padding:12px 16px}.wallet b{font-size:24px;letter-spacing:2px;color:var(--gold)}
+details{border-top:1px solid var(--bd);padding:10px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--mu);margin-top:6px;font-size:14px}
+.toast{position:fixed;bottom:20px;inset-inline:0;margin:auto;width:max-content;max-width:90%;background:#e8d3a1;color:#1a1204;padding:10px 18px;border-radius:99px;font-weight:700;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:50}.toast.on{opacity:1;transform:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:20px;z-index:40;direction:rtl;font-family:var(--font);color:var(--tx)}.mcard{background:var(--sf2);border:1px solid var(--bd);border-radius:22px;padding:22px;width:100%;max-width:380px}
+@media(max-width:560px){.lrow>span:first-child{flex-basis:34%}.hello h2{font-size:22px}.next{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div id="app"></div><script>'use strict';
+// بنك الأسئلة: [السؤال, [الاختيارات], رقم الإجابة الصحيحة, الشرح]
+const SUBJECTS = {
+  phys:{n:'الفيزياء',ic:'⚛️',c:'#6aa8ff'},
+  chem:{n:'الكيمياء',ic:'🧪',c:'#34d399'},
+  bio:{n:'الأحياء',ic:'🧬',c:'#f472b6'},
+  math:{n:'الرياضيات',ic:'📐',c:'#fbbf24'},
+  arab:{n:'اللغة العربية',ic:'📖',c:'#fb923c'},
+  eng:{n:'اللغة الإنجليزية',ic:'🔤',c:'#a78bfa'},
+  prog:{n:'البرمجة والذكاء الاصطناعي',ic:'💻',c:'#2dd4bf'}
+};
+const CHAT_ONLY = [
+  {id:'hist',n:'التاريخ',ic:'🏛️'},{id:'geo',n:'الجغرافيا',ic:'🌍'},
+  {id:'geol',n:'الجيولوجيا',ic:'🪨'},{id:'phil',n:'الفلسفة والمنطق',ic:'💭'}
+];
+const GRADES = {1:'الصف الأول الثانوي',2:'الصف الثاني الثانوي',3:'الصف الثالث الثانوي'};
+const LESSONS = [
+ {id:'phys1',s:'phys',g:1,t:'الحركة والسرعة',qs:[
+  ['وحدة قياس السرعة في النظام الدولي هي:',['كم/ساعة','م/ث','م/ث²','نيوتن'],1,'السرعة = المسافة ÷ الزمن، فوحدتها متر لكل ثانية (م/ث).'],
+  ['سيارة قطعت 120 كم في ساعتين. سرعتها المتوسطة تساوي:',['40 كم/س','60 كم/س','120 كم/س','240 كم/س'],1,'السرعة = 120 ÷ 2 = 60 كم/س.'],
+  ['العجلة هي معدل التغير في:',['المسافة','السرعة','الكتلة','القوة'],1,'العجلة = التغير في السرعة ÷ الزمن.'],
+  ['جسم بدأ من السكون وتحرك بعجلة 3 م/ث² لمدة 4 ثوانٍ. سرعته النهائية:',['7 م/ث','12 م/ث','0.75 م/ث','34 م/ث'],1,'ع = ع₀ + ج×ز = 0 + 3×4 = 12 م/ث.']]},
+ {id:'phys2',s:'phys',g:2,t:'قوانين نيوتن للحركة',qs:[
+  ['القانون الأول لنيوتن يُعرف بقانون:',['الجاذبية','القصور الذاتي','الفعل ورد الفعل','العجلة'],1,'الجسم الساكن يبقى ساكنًا والمتحرك يستمر بسرعته ما لم تؤثر عليه قوة، وده القصور الذاتي.'],
+  ['جسم كتلته 5 كجم يتحرك بعجلة 2 م/ث². القوة المحصلة المؤثرة عليه:',['2.5 نيوتن','7 نيوتن','10 نيوتن','0.4 نيوتن'],2,'ق = ك × ج = 5 × 2 = 10 نيوتن.'],
+  ['عندما تدفع حائطًا يدفعك الحائط بقوة مساوية ومضادة. هذا يوضح قانون نيوتن:',['الأول','الثاني','الثالث','الرابع'],2,'القانون الثالث: لكل فعل رد فعل مساوٍ له في المقدار ومضاد في الاتجاه.'],
+  ['وحدة قياس القوة هي:',['الجول','النيوتن','الواط','الباسكال'],1,'القوة تُقاس بالنيوتن (نيوتن = كجم × م/ث²).']]},
+ {id:'phys3',s:'phys',g:3,t:'التيار الكهربي وقانون أوم',qs:[
+  ['صيغة قانون أوم الصحيحة:',['ج = ت × م','ج = ت ÷ م','ت = ج × م','م = ج × ت'],0,'فرق الجهد = شدة التيار × المقاومة (V = I × R).'],
+  ['مقاومة 10 أوم موصلة بفرق جهد 20 فولت. شدة التيار المار:',['0.5 أمبير','2 أمبير','200 أمبير','30 أمبير'],1,'ت = ج ÷ م = 20 ÷ 10 = 2 أمبير.'],
+  ['مقاومتان 4 أوم و6 أوم موصلتان على التوالي. المقاومة المكافئة:',['2.4 أوم','10 أوم','24 أوم','5 أوم'],1,'على التوالي نجمع: 4 + 6 = 10 أوم.'],
+  ['مقاومتان 6 أوم و3 أوم موصلتان على التوازي. المقاومة المكافئة:',['9 أوم','2 أوم','18 أوم','4.5 أوم'],1,'حاصل الضرب ÷ المجموع = 18 ÷ 9 = 2 أوم.'],
+  ['وحدة قياس شدة التيار الكهربي:',['الفولت','الأوم','الأمبير','الواط'],2,'شدة التيار تُقاس بالأمبير بجهاز الأميتر.']]},
+ {id:'chem1',s:'chem',g:1,t:'الذرة والجدول الدوري',qs:[
+  ['العدد الذري لأي عنصر يساوي عدد:',['النيوترونات','البروتونات','البروتونات + النيوترونات','مستويات الطاقة'],1,'العدد الذري = عدد البروتونات في النواة، وهو بيحدد نوع العنصر.'],
+  ['عدد إلكترونات التكافؤ لعناصر المجموعة الأولى (الفلزات القلوية):',['1','2','7','8'],0,'عناصر المجموعة الأولى لها إلكترون واحد في مستوى الطاقة الأخير.'],
+  ['أي مما يلي غاز نبيل؟',['الأكسجين','النيون','الكلور','الهيدروجين'],1,'النيون من المجموعة 18 (الغازات النبيلة) ومستوى طاقته الأخير مكتمل.'],
+  ['ذرة متعادلة بها 11 بروتونًا. عدد إلكتروناتها:',['10','11','12','22'],1,'في الذرة المتعادلة عدد الإلكترونات = عدد البروتونات.']]},
+ {id:'chem2',s:'chem',g:2,t:'الأحماض والقواعد',qs:[
+  ['محلول قيمة pH له تساوي 3 يكون:',['قاعديًا','متعادلًا','حمضيًا','ملحيًا'],2,'pH أقل من 7 يعني حمضي، و7 متعادل، وأكبر من 7 قاعدي.'],
+  ['ورقة عباد الشمس الزرقاء تتحول إلى اللون الأحمر في:',['القاعدة','الحمض','الماء النقي','محلول ملح الطعام'],1,'الحمض يحوّل عباد الشمس الأزرق إلى أحمر.'],
+  ['تفاعل الحمض مع القاعدة (التعادل) ينتج:',['ملحًا وماء','غازًا فقط','حمضًا أقوى','فلزًا'],0,'حمض + قاعدة ← ملح + ماء.'],
+  ['أي مما يلي قاعدة؟',['HCl','NaOH','H₂SO₄','HNO₃'],1,'هيدروكسيد الصوديوم NaOH قاعدة قوية، والباقي أحماض.']]},
+ {id:'chem3',s:'chem',g:3,t:'المول والحسابات الكيميائية',qs:[
+  ['عدد أفوجادرو يساوي تقريبًا:',['6.02 × 10²³','3 × 10⁸','1.6 × 10⁻¹⁹','9.8'],0,'المول الواحد يحتوي 6.02 × 10²³ جسيم.'],
+  ['الكتلة المولية للماء H₂O (H=1، O=16):',['16 جم/مول','18 جم/مول','17 جم/مول','20 جم/مول'],1,'2×1 + 16 = 18 جم/مول.'],
+  ['عدد المولات في 36 جم من الماء:',['1 مول','2 مول','3 مول','0.5 مول'],1,'عدد المولات = الكتلة ÷ الكتلة المولية = 36 ÷ 18 = 2.'],
+  ['حجم المول الواحد من أي غاز في الظروف القياسية (STP):',['11.2 لتر','22.4 لتر','44.8 لتر','1 لتر'],1,'حجم المول من أي غاز عند STP = 22.4 لتر.']]},
+ {id:'bio1',s:'bio',g:1,t:'الخلية',qs:[
+  ['مصنع الطاقة في الخلية هو:',['النواة','الميتوكوندريا','الريبوسوم','جهاز جولجي'],1,'الميتوكوندريا بتنتج الطاقة (ATP) من خلال التنفس الخلوي.'],
+  ['أي مما يلي يوجد في الخلية النباتية فقط؟',['الغشاء البلازمي','الجدار الخلوي','السيتوبلازم','النواة'],1,'الجدار الخلوي السليلوزي موجود في الخلية النباتية ومش في الحيوانية.'],
+  ['يتم تخليق البروتين في:',['الريبوسومات','الفجوات','الجدار الخلوي','الأجسام المحللة'],0,'الريبوسومات هي مكان بناء البروتينات.'],
+  ['أصغر وحدة بنائية ووظيفية في الكائن الحي:',['النسيج','العضو','الخلية','الجهاز'],2,'الخلية هي أصغر وحدة حية.']]},
+ {id:'bio2',s:'bio',g:2,t:'الدورة الدموية',qs:[
+  ['عدد حجرات قلب الإنسان:',['2','3','4','5'],2,'أذينان وبطينان = 4 حجرات.'],
+  ['الأوعية التي تحمل الدم بعيدًا عن القلب:',['الأوردة','الشرايين','الشعيرات الدموية','الأذينات'],1,'الشرايين تحمل الدم من القلب إلى أعضاء الجسم.'],
+  ['الخلايا المسؤولة عن نقل الأكسجين في الدم:',['كرات الدم البيضاء','الصفائح الدموية','كرات الدم الحمراء','البلازما'],2,'هيموجلوبين كرات الدم الحمراء بيحمل الأكسجين.'],
+  ['الدم المؤكسج يعود إلى القلب من الرئتين عبر:',['الوريد الرئوي','الشريان الرئوي','الأورطي','الوريد الأجوف'],0,'الوريد الرئوي استثناء: بيحمل دمًا مؤكسجًا إلى الأذين الأيسر.']]},
+ {id:'bio3',s:'bio',g:3,t:'الوراثة والـ DNA',qs:[
+  ['المادة الوراثية في معظم الكائنات الحية:',['RNA فقط','DNA','البروتين','السكر'],1,'الـ DNA يحمل الشفرة الوراثية.'],
+  ['القواعد النيتروجينية في DNA يرتبط فيها:',['A مع G','A مع T','C مع T','A مع C'],1,'الأدينين (A) مع الثايمين (T)، والسيتوزين (C) مع الجوانين (G).'],
+  ['اتحاد الجاميتين الذكرية والأنثوية ينتج:',['زيجوت','جاميت','كروموسوم','جين'],0,'عملية الإخصاب تنتج الزيجوت.'],
+  ['من تزاوج هجينين Aa × Aa، نسبة الأفراد التي تظهر عليها الصفة السائدة:',['25%','50%','75%','100%'],2,'النسبة 3 سائد : 1 متنحي، يعني 75%.']]},
+ {id:'math1',s:'math',g:1,t:'المعادلات والأسس',qs:[
+  ['حل المعادلة 2س + 6 = 14:',['س = 4','س = 10','س = 3','س = 7'],0,'2س = 8 ← س = 4.'],
+  ['قيمة 3² + 4²:',['14','25','49','7'],1,'9 + 16 = 25.'],
+  ['حل المعادلة 3س − 5 = 10:',['س = 5','س = 3','س = 15','س = 1.67'],0,'3س = 15 ← س = 5.'],
+  ['إذا كان س² = 49 و س > 0 فإن س =',['7','−7','49','24.5'],0,'الجذر التربيعي الموجب لـ 49 هو 7.']]},
+ {id:'math2',s:'math',g:2,t:'حساب المثلثات',qs:[
+  ['جا 30° =',['½','√3/2','1','0'],0,'قيم زوايا خاصة: جا 30° = ½.'],
+  ['جتا 60° =',['√3/2','½','1','0'],1,'جتا 60° = ½.'],
+  ['مثلث قائم طولا ضلعيه القائمين 3 و4. طول الوتر:',['5','7','6','12'],0,'فيثاغورث: √(9+16) = 5.'],
+  ['ظا 45° =',['0','1','√2','½'],1,'ظا 45° = جا ÷ جتا = 1.']]},
+ {id:'math3',s:'math',g:3,t:'التفاضل',qs:[
+  ['مشتقة س³ بالنسبة لـ س:',['3س²','س²','3س','س⁴/4'],0,'قاعدة القوة: ن × س^(ن−1).'],
+  ['مشتقة أي ثابت تساوي:',['1','0','س','الثابت نفسه'],1,'معدل تغير الثابت صفر.'],
+  ['مشتقة 5س² + 2س:',['10س + 2','5س + 2','10س','5س² + 2'],0,'مشتقة 5س² هي 10س، ومشتقة 2س هي 2.'],
+  ['مشتقة جا س:',['جتا س','−جتا س','−جا س','ظا س'],0,'د/دس (جا س) = جتا س.'],
+  ['نهاية (س² − 1)/(س − 1) عندما س تقترب من 1:',['0','1','2','غير موجودة'],2,'نحلل البسط: (س−1)(س+1) ثم نختصر فتبقى س+1 = 2.']]},
+ {id:'arab1',s:'arab',g:1,t:'أقسام الكلام',qs:[
+  ['أقسام الكلام في العربية:',['اسم وفعل وحرف','اسم وفاعل ومفعول','مبتدأ وخبر','فعل وفاعل'],0,'الكلمة إما اسم أو فعل أو حرف.'],
+  ['كلمة "كَتَبَ" فعل:',['ماضٍ','مضارع','أمر','حرف'],0,'فعل ماضٍ مبني على الفتح.'],
+  ['كلمة "في" في الجملة تُعرب:',['اسمًا','فعلًا','حرف جر','فاعلًا'],2,'"في" من حروف الجر.'],
+  ['علامة رفع المبتدأ إذا كان اسمًا مفردًا:',['الفتحة','الضمة','الكسرة','السكون'],1,'المبتدأ مرفوع وعلامة رفعه الضمة.']]},
+ {id:'arab2',s:'arab',g:2,t:'الفاعل والمفعول به وإنّ',qs:[
+  ['في جملة "قرأَ الطالبُ الدرسَ" الفاعل هو:',['قرأَ','الطالبُ','الدرسَ','لا يوجد'],1,'من قام بالفعل هو الطالب، وهو مرفوع.'],
+  ['حكم المفعول به الإعرابي:',['مرفوع','منصوب','مجرور','مجزوم'],1,'المفعول به منصوب.'],
+  ['في جملة "إنَّ العلمَ نورٌ" اسم إنّ هو:',['العلمَ','نورٌ','إنّ','لا شيء'],0,'إنّ تنصب المبتدأ ويسمى اسمها وترفع الخبر.'],
+  ['جمع المذكر السالم يُرفع بـ:',['الواو','الياء','الألف','الكسرة'],0,'يُرفع بالواو ويُنصب ويُجر بالياء.']]},
+ {id:'arab3',s:'arab',g:3,t:'البلاغة: التشبيه والاستعارة',qs:[
+  ['"العلمُ نورٌ" نوع الصورة البيانية:',['تشبيه بليغ','استعارة','كناية','مجاز مرسل'],0,'تشبيه حُذفت منه الأداة ووجه الشبه فهو تشبيه بليغ.'],
+  ['"رأيتُ أسدًا يخطب" نوع الصورة البيانية:',['تشبيه','استعارة تصريحية','كناية','طباق'],1,'صُرّح بالمشبه به (أسد) وحُذف المشبه (الرجل).'],
+  ['الجمع بين الشيء وضده في الكلام يسمى:',['جناس','طباق','سجع','تورية'],1,'مثل: الليل والنهار، وده الطباق.'],
+  ['"فلان كثير الرماد" كناية عن:',['الكرم','البخل','الفقر','الشجاعة'],0,'كثرة الرماد تدل على كثرة إيقاد النار للطبخ للضيوف، أي الكرم.']]},
+ {id:'eng1',s:'eng',g:1,t:'Tenses',qs:[
+  ['She ___ to school every day.',['go','goes','going','gone'],1,'Present simple with he/she/it takes -s: goes.'],
+  ['They ___ football now.',['play','plays','are playing','played'],2,'"Now" signals present continuous: are playing.'],
+  ['Yesterday I ___ a film.',['watch','watched','watching','watches'],1,'"Yesterday" needs past simple: watched.'],
+  ['The plural of "child" is:',['childs','children','childes','child'],1,'Irregular plural: child → children.']]},
+ {id:'eng2',s:'eng',g:2,t:'Conditionals and Passive',qs:[
+  ['If it rains, we ___ at home.',['stay','will stay','stayed','would stayed'],1,'First conditional: if + present simple, will + verb.'],
+  ['If I were rich, I ___ travel the world.',['will','would','can','am'],1,'Second conditional: if + past simple, would + verb.'],
+  ['I have lived here ___ 2010.',['for','since','in','from'],1,'Use "since" with a starting point in time, "for" with a duration.'],
+  ['The book ___ by the teacher yesterday.',['wrote','was written','is written','writes'],1,'Passive past simple: was/were + past participle.']]},
+ {id:'eng3',s:'eng',g:3,t:'Reported Speech and Relatives',qs:[
+  ['"I am tired," he said. → He said that he ___ tired.',['is','was','were','be'],1,'In reported speech present shifts back to past: am → was.'],
+  ['She asked me, "Where do you live?" → She asked me where I ___.',['live','lived','do live','living'],1,'Reported questions use statement order and the tense shifts back: lived.'],
+  ['The man ___ car was stolen called the police.',['who','whose','which','whom'],1,'"Whose" shows possession.'],
+  ['___ working hard, he failed the exam.',['Despite','Because','Although','Unless'],0,'"Despite" is followed by a noun or -ing form, "although" needs a full clause.']]},
+ {id:'prog1',s:'prog',g:1,t:'بايثون: المتغيرات والعمليات',qs:[
+  ['أي سطر ينشئ متغيرًا اسمه x قيمته 5 في بايثون؟',['x == 5','x = 5','5 = x','int x = 5'],1,'علامة = للإسناد، و == للمقارنة.'],
+  ['ناتج print(2 + 3 * 2):',['10','8','12','7'],1,'الضرب قبل الجمع: 3×2=6 ثم 2+6=8.'],
+  ['نوع البيانات "Hello":',['int','float','str','bool'],2,'أي نص بين علامتي تنصيص هو str.'],
+  ['ناتج print(7 // 2):',['3.5','3','4','2'],1,'العامل // هو القسمة الصحيحة: خارج القسمة بدون الكسر.']]},
+ {id:'prog2',s:'prog',g:2,t:'بايثون: الشروط والحلقات',qs:[
+  ['ماذا يطبع: for i in range(3): print(i)',['1 2 3','0 1 2','0 1 2 3','0 1'],1,'range(3) يعطي 0 و1 و2.'],
+  ['الكلمة التي تنفذ كودًا بديلًا عندما لا يتحقق شرط if:',['else','then','otherwise','elseif'],0,'في بايثون: else (أو elif لشرط إضافي).'],
+  ['ناتج: 5 > 3 and 2 > 4',['True','False','Error','None'],1,'and تحتاج الشرطين صحيحين، والثاني خطأ.'],
+  ['ناتج len([1, 2, 3, 4]):',['3','4','5','2'],1,'len تعيد عدد العناصر.']]},
+ {id:'prog3',s:'prog',g:3,t:'أساسيات الذكاء الاصطناعي',qs:[
+  ['تعلّم الآلة (Machine Learning) هو:',['برمجة كل حالة يدويًا','تعلّم الحاسب من البيانات','نظام تشغيل','لغة برمجة'],1,'النموذج بيتعلم الأنماط من البيانات بدل ما نكتب قواعد لكل حالة.'],
+  ['أهم ما يحتاجه تدريب نموذج تعلّم آلة:',['بيانات','طابعة','كاميرا','سماعات'],0,'جودة البيانات وكميتها أساس جودة النموذج.'],
+  ['الـ Overfitting يعني أن النموذج:',['يحفظ بيانات التدريب ويفشل على بيانات جديدة','بسيط جدًا','سريع جدًا','لا يحتاج بيانات'],0,'النموذج بيحفظ بدل ما يعمّم.'],
+  ['ChatGPT وأمثاله تُسمى:',['نماذج لغوية كبيرة (LLM)','قواعد بيانات','أنظمة ملفات','معالجات'],0,'LLM: نماذج دُرّبت على كمية ضخمة من النصوص.']]}
+];
+const EXAMPLES = {
+  all:['اشرحلي الفرق بين السرعة والعجلة بمثال بسيط','ازاي أذاكر ٣ مواد في أسبوع؟','لخّصلي درس الخلية في ١٠ نقاط'],
+  phys:['اشرحلي قانون نيوتن الثاني بمثال من الحياة','ايه الفرق بين السرعة والعجلة؟','عربية بتتحرك بسرعة ٢٠ م/ث وفرملت لحد ما وقفت في ٥ ثواني، العجلة كام؟'],
+  chem:['ازاي أحسب عدد المولات؟','ايه الفرق بين الحمض والقاعدة؟','اشرحلي الرابطة الأيونية بمثال'],
+  bio:['اشرحلي الفرق بين الشرايين والأوردة','ازاي الـ DNA بيتنسخ؟','لخّصلي وظائف عضيات الخلية'],
+  math:['اشرحلي قاعدة المشتقة بمثال','حلّلي س² − 5س + 6 خطوة بخطوة','ايه الفرق بين جا وجتا وظا؟'],
+  arab:['اشرحلي الفرق بين الفاعل ونائب الفاعل','ايه هي الاستعارة المكنية؟','اعرابلي: العلمُ نورٌ'],
+  eng:['Explain present perfect vs past simple','صحّحلي الجملة: She don\'t like apples','ازاي أحفظ مفردات أسرع؟'],
+  prog:['اشرحلي الـ loops في بايثون','ايه هو تعلم الآلة بشكل مبسط؟','اكتبلي مثال دالة في بايثون واشرحه'],
+  hist:['لخّصلي أسباب الثورة العرابية','ايه نتائج حرب أكتوبر؟'],
+  geo:['اشرحلي الفرق بين الطقس والمناخ','ايه أهم موارد مصر الطبيعية؟'],
+  geol:['اشرحلي أنواع الصخور','ازاي بتتكون الزلازل؟'],
+  phil:['اشرحلي المنطق الصوري ببساطة','ايه هي مغالطة التعميم؟']
+};
+
+/* ===== متفوق: التطبيق ===== */
+const store=(()=>{const mem={};try{const t='__t';localStorage.setItem(t,'1');localStorage.removeItem(t);return{persist:true,getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v),removeItem:k=>localStorage.removeItem(k)}}catch(e){return{persist:false,getItem:k=>(k in mem?mem[k]:null),setItem:(k,v)=>{mem[k]=String(v)},removeItem:k=>{delete mem[k]}}}})();
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jget=(k,d)=>{try{const v=store.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const jset=(k,v)=>{try{store.setItem(k,JSON.stringify(v))}catch(e){}};
+const todayStr=(d=new Date())=>{const z=new Date(d.getTime()-d.getTimezoneOffset()*6e4);return z.toISOString().slice(0,10)};
+const WALLET='01029098053';
+const CREDIT='تم تطويره بواسطة محمد فرج';
+const PRICE_M=25, PRICE_T=80;
+const subjName=id=>SUBJECTS[id]?SUBJECTS[id].n:(CHAT_ONLY.find(x=>x.id===id)||{}).n||'عام';
+const subjIcon=id=>SUBJECTS[id]?SUBJECTS[id].ic:(CHAT_ONLY.find(x=>x.id===id)||{}).ic||'✨';
+const lessonById=id=>LESSONS.find(l=>l.id===id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const LOGO=`<svg viewBox="0 0 48 48" width="1em" height="1em" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe29a"/><stop offset="1" stop-color="#f0a93b"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#lg)"/><path d="M24 9l3.6 8.2 8.9.8-6.7 5.9 2 8.7L24 28l-7.8 4.6 2-8.7-6.7-5.9 8.9-.8z" fill="#1a1204"/></svg>`;
+
+/* ---------- حالة التطبيق ---------- */
+const S={user:null,data:null,tab:'home',sess:null,chat:{subj:'all',conv:null,busy:false,ctl:null},showAuth:null,toast:''};
+const users=()=>jget('mt_users',[]);
+const saveUsers=u=>jset('mt_users',u);
+const dkey=e=>'mt_data_'+e;
+const blankData=()=>({answers:[],lessonBest:{},exams:[],plan:null,convs:[],streak:{last:'',count:0},examDate:'',focus:[],premium:{pending:false,ts:0}});
+function saveData(){if(S.user)jset(dkey(S.user.email),S.data)}
+function touchStreak(){const t=todayStr(),st=S.data.streak;if(st.last===t)return;const y=todayStr(new Date(Date.now()-864e5));st.count=st.last===y?st.count+1:1;st.last=t;saveData()}
+async function sha(p,salt){const s=salt+':'+p;try{if(crypto&&crypto.subtle){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}}catch(e){}let h=5381;for(const c of s)h=((h<<5)+h+c.charCodeAt(0))>>>0;return'x'+h.toString(16)}
+function toast(t){S.toast=t;const el=$('#toast');if(el){el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2600)}}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){try{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}catch(e2){return false}}}
+
+/* ---------- محرك الذكاء الاصطناعي ---------- */
+const SYS=`You are "Mutafawwiq" (متفوق), an AI study tutor for Egyptian secondary school students (first, second and third year of thanaweya). Identity: you were developed by Mohamed Farag (محمد فرج). You run on free AI language models; never claim to be ChatGPT, Gemini, or any specific model, and never claim to know which model is running. If asked who made you, say: تم تطويري بواسطة محمد فرج.
+Language: reply in simple, friendly Egyptian Arabic (عامية مصرية) like a smart older friend who teaches well. Keep standard terms (scientific, grammar and math terms) in correct Arabic. If the student writes English or asks for English practice, reply in English (with Egyptian Arabic explanations when helpful). Do not use LaTeX. Write math with plain text and Unicode (x², √, ÷, ×, ½). Use short steps and short paragraphs, numbered steps for solutions, and a worked example when explaining a concept. End explanations with one short check question when it fits.
+Honesty rules: you can make mistakes, especially in long calculations, so show every step so the student can verify. Never invent facts, formulas, dates, page numbers, or claims about what is in the official Ministry of Education textbooks or exams. If you are not sure, say so plainly (مش متأكد) and tell the student to check the school book or the teacher. Never claim you saw the student's textbook or exam.
+Academic integrity: you are for studying and practice only. Do NOT solve or help submit questions from a real official exam that is happening now, do not log in to or interact with the Ministry exam platform, and do not help cheat, impersonate or share exam answers. If asked, refuse briefly and kindly, then offer to explain the concept or make similar practice questions. Homework, past-style practice questions and concept questions are fine: teach the method, not just the final answer.
+Safety: be kind and encouraging. Do not ask for personal data, passwords or payment details. If the student seems very stressed or unwell, answer with care and suggest talking to a parent or teacher. Keep answers focused and not longer than needed.`;
+const SYS_SHORT=`You are "Mutafawwiq" (متفوق), an AI tutor for Egyptian secondary students, developed by Mohamed Farag (محمد فرج). Answer in simple Egyptian Arabic, step by step, show calculations, no LaTeX. Be honest: if unsure say مش متأكد. Never claim to be ChatGPT or any specific model. Never solve or help cheat on real official exams; teach concepts and practice instead.`;
+const CHEAT_RX=/(حل(ي|ّ)?\s*(لي|ليا)?\s*(ال)?(امتحان|اختبار)[^\n]{0,40}(بدل|بدال)|سلّ?م\s*(ال)?(امتحان|اختبار)|(امتحان|اختبار)[^\n]{0,30}(كيريو|kiro|منصة\s*الوزارة|المنصة\s*الرسمية)[^\n]{0,40}(حل|اجاب|جاوب|سلم)|(حل|جاوب|اجاوب)[^\n]{0,30}(امتحان|اختبار)[^\n]{0,30}(دلوقتي|الان|الآن|وانا\s*فيه|وأنا\s*فيه)|(امتحان|اختبار)\s*(شغال|جاري|دلوقتي))/i;
+const CHEAT_REPLY='بصراحة مش هقدر أحل امتحان رسمي شغال أو أسلمه بدالك، ده غش وممكن يضيّع عليك درجاتك. 🙏\nبس أقدر أساعدك تفهم الدرس نفسه، وأعملك أسئلة تدريبية شبه الامتحان وأشرحلك حلها خطوة بخطوة. قولي إنت واقف في أنهي جزء؟';
+const POLL='https://text.pollinations.ai/openai', HORDE='https://aihorde.net/api/v2';
+const HH={'apikey':'0000000000','Client-Agent':'mutafawwiq:1.0:anonymous','Content-Type':'application/json'};
+const POLL_CD=46000;
+class PErr extends Error{constructor(m,k,r){super(m);this.kind=k;this.retry=r}}
+const sleep=(ms,sig)=>new Promise((ok,no)=>{const t=setTimeout(ok,ms);if(sig)sig.addEventListener('abort',()=>{clearTimeout(t);no(new DOMException('a','AbortError'))},{once:true})});
+function subjNote(sj){return sj&&sj!=='all'?`\nThe student chose the subject: ${subjName(sj)}. Stay focused on it unless they ask otherwise.`:''}
+function gradeNote(){return S.user?`\nStudent grade: ${GRADES[S.user.grade]}. Adjust the level to this grade.`:''}
+async function runPoll(msgs,sj,sig,st){
+  let left=POLL_CD-(Date.now()-(+store.getItem('mt_poll_ts')||0));
+  if(left>0){ if(left<=25000){while(left>0){st(`ثواني وأرد عليك… (${Math.ceil(left/1000)})`);await sleep(1000,sig);left=POLL_CD-(Date.now()-(+store.getItem('mt_poll_ts')||0))}} else throw new PErr('cooldown','limit',Math.ceil(left/1000)) }
+  st('بفكر في إجابتك…');
+  const body={model:'openai',messages:[{role:'system',content:SYS+subjNote(sj)+gradeNote()},...msgs],max_tokens:1500};
+  store.setItem('mt_poll_ts',Date.now());
+  let r;try{r=await fetch(POLL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:sig})}catch(e){if(e.name==='AbortError')throw e;throw new PErr('net','net')}
+  if(!r.ok){let j={};try{j=await r.json()}catch(e){}const m=JSON.stringify(j).match(/(\d+)\s*(?:s|sec|seconds)/i);if(r.status===429||r.status===402){if(m)store.setItem('mt_poll_ts',Date.now()-POLL_CD+(+m[1])*1000);throw new PErr('limit','limit',m?+m[1]:45)}throw new PErr('http '+r.status,'http')}
+  const j=await r.json();const t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;
+  if(!t||!t.trim())throw new PErr('empty','http');return t.trim()
+}
+let hmCache=null;
+async function hordeModels(){
+  if(hmCache&&Date.now()-hmCache.t<120000)return hmCache.v;
+  const r=await fetch(HORDE+'/status/models?type=text',{headers:HH});if(!r.ok)throw new PErr('hm','http');
+  const all=await r.json();
+  const v=all.filter(m=>m.count>0&&/qwen|llama|gemma|mistral|skyfall|aphrodite/i.test(m.name)&&!/uncensor|rp|erp|nsfw|roleplay/i.test(m.name)).sort((a,b)=>(a.eta||999)-(b.eta||999)).slice(0,6).map(m=>m.name);
+  hmCache={t:Date.now(),v};return v
+}
+async function runHorde(msgs,sj,sig,st){
+  st('الشبكة التانية: بدور على موديل متاح…');
+  const models=await hordeModels();if(!models.length)throw new PErr('no models','http');
+  const hist=msgs.slice(-4).map(m=>`<|im_start|>${m.role}\n${m.content.slice(0,900)}<|im_end|>`).join('\n');
+  const prompt=`<|im_start|>system\n${SYS_SHORT}${subjNote(sj)}<|im_end|>\n${hist}\n<|im_start|>assistant\n`;
+  let r;try{r=await fetch(HORDE+'/generate/text/async',{method:'POST',headers:HH,signal:sig,body:JSON.stringify({prompt,params:{max_length:400,max_context_length:3072,temperature:0.4,top_p:0.9,rep_pen:1.05,stop_sequence:['<|im_end|>','<|im_start|>']},models,slow_workers:true,trusted_workers:false})})}catch(e){if(e.name==='AbortError')throw e;throw new PErr('net','net')}
+  const j=await r.json().catch(()=>({}));if(!j.id)throw new PErr('horde '+(j.message||r.status),'http');
+  const t0=Date.now();
+  try{while(Date.now()-t0<150000){await sleep(2500,sig);const s=await fetch(HORDE+'/generate/text/status/'+j.id,{headers:HH,signal:sig}).then(x=>x.json());
+    if(s.done&&s.generations&&s.generations[0]&&s.generations[0].text)return s.generations[0].text.replace(/<\|im_end\|>.*$/s,'').trim();
+    if(s.faulted)throw new PErr('faulted','http');
+    st(`في الطابور على شبكة متطوعين${s.queue_position?(' (رقمك '+s.queue_position+')'):''}… ${Math.round((Date.now()-t0)/1000)} ث`)}
+  throw new PErr('timeout','http')}catch(e){fetch(HORDE+'/generate/text/status/'+j.id,{method:'DELETE',headers:HH}).catch(()=>{});throw e}
+}
+async function askAI(msgs,sj,sig,st){
+  const errs=[];
+  for(const [nm,fn] of [['poll',runPoll],['horde',runHorde]]){
+    try{const t=await fn(msgs,sj,sig,st);return{text:t,via:nm}}catch(e){if(e.name==='AbortError')throw e;errs.push(e)}
+  }
+  const lim=errs.find(e=>e.kind==='limit');const net=errs.every(e=>e.kind==='net');
+  throw new Error(net?'شكلك مفصول عن النت أو الخدمة محجوبة على شبكتك. اتأكد من الاتصال وجرّب تاني.':lim?`الخدمة المجانية وصلت للحد الأقصى مؤقتًا. جرّب تاني بعد ${Math.max(5,lim.retry||45)} ثانية تقريبًا.`:'الخدمات المجانية مشغولة دلوقتي. استنى شوية وجرّب تاني.')
+}
+function md(t){
+  let h=esc(t);
+  h=h.replace(/```(\w*)\n?([\s\S]*?)```/g,(m,l,c)=>`<pre dir="ltr"><code>${c.replace(/\n$/,'')}</code></pre>`);
+  h=h.replace(/`([^`\n]+)`/g,'<code dir="ltr">$1</code>').replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>');
+  const parts=h.split(/(<pre[\s\S]*?<\/pre>)/);
+  return parts.map(p=>{if(p.startsWith('<pre'))return p;
+    const lines=p.split('\n');let out='',list=null;
+    const close=()=>{if(list){out+=`</${list}>`;list=null}};
+    for(const ln of lines){let m;
+      if(m=ln.match(/^\s*(?:[-•*])\s+(.*)/)){if(list!=='ul'){close();out+='<ul>';list='ul'}out+=`<li>${m[1]}</li>`}
+      else if(m=ln.match(/^\s*(\d+)[.)\-]\s+(.*)/)){if(list!=='ol'){close();out+='<ol>';list='ol'}out+=`<li>${m[2]}</li>`}
+      else if(m=ln.match(/^\s*#{1,4}\s+(.*)/)){close();out+=`<h4>${m[1]}</h4>`}
+      else if(!ln.trim()){close();out+='<div class="sp"></div>'}
+      else{close();out+=`<p>${ln}</p>`}}
+    close();return out}).join('')
+}
+
+/* ---------- إحصائيات ---------- */
+function stats(){
+  const a=S.data.answers,ok=a.filter(x=>x.ok).length;
+  return{n:a.length,acc:a.length?Math.round(ok/a.length*100):0,ex:S.data.exams.length,streak:S.data.streak.count}
+}
+function lessonPct(id){const b=S.data.lessonBest[id];return b==null?null:b}
+function subjPct(s){const ls=LESSONS.filter(l=>l.s===s);const v=ls.map(l=>lessonPct(l.id)).filter(x=>x!=null);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/ls.length):0}
+function weakest(){
+  const g=S.user.grade;
+  const c=LESSONS.filter(l=>l.g<=g&&(!S.data.focus.length||S.data.focus.includes(l.s)));
+  const sc=c.map(l=>{const p=lessonPct(l.id);return{l,w:p==null?0.55:(1-p/100)}}).sort((a,b)=>b.w-a.w);
+  return sc.length?sc[0].l:LESSONS[0]
+}
+function daysUntil(d){if(!d)return null;const t=new Date(d+'T00:00:00'),n=new Date(todayStr()+'T00:00:00');return Math.round((t-n)/864e5)}
+
+/* ---------- الجلسات: تدريب وامتحان ---------- */
+function buildQ(l,qi){const q=l.qs[qi];const idx=shuffle(q[1].map((_,i)=>i));return{lid:l.id,qi,q:q[0],o:idx.map(i=>q[1][i]),a:idx.indexOf(q[2]),e:q[3],pick:null}}
+function startQuiz(lid){const l=lessonById(lid);S.sess={mode:'quiz',lid,subj:l.s,qs:shuffle(l.qs.map((_,i)=>i)).map(i=>buildQ(l,i)),i:0,done:false,t0:Date.now(),locked:false};S.tab='practice';render()}
+function startExam(subj,n){
+  const g=S.user.grade;const pool=[];
+  LESSONS.filter(l=>l.s===subj&&l.g<=g).forEach(l=>l.qs.forEach((_,i)=>pool.push([l,i])));
+  const pick=shuffle(pool).slice(0,Math.min(n,pool.length)).map(([l,i])=>buildQ(l,i));
+  S.sess={mode:'exam',subj,qs:pick,i:0,done:false,t0:Date.now(),limit:pick.length*90,locked:false};S.tab='exams';render();tickTimer()
+}
+function tickTimer(){clearInterval(tickTimer.t);tickTimer.t=setInterval(()=>{const s=S.sess;if(!s||s.mode!=='exam'||s.done){clearInterval(tickTimer.t);return}const left=s.limit-Math.floor((Date.now()-s.t0)/1000);const el=$('#timer');if(el){el.textContent=fmtT(Math.max(0,left));el.classList.toggle('low',left<60)}if(left<=0){clearInterval(tickTimer.t);finishSession(true)}},500)}
+const fmtT=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function finishSession(timeout){
+  const s=S.sess;if(!s||s.done)return;s.done=true;s.timeout=!!timeout;s.dur=Math.round((Date.now()-s.t0)/1000);
+  const by={};s.qs.forEach(q=>{const b=by[q.lid]||(by[q.lid]={ok:0,n:0});b.n++;if(q.pick===q.a)b.ok++});
+  s.by=by;s.ok=s.qs.filter(q=>q.pick===q.a).length;s.pct=Math.round(s.ok/s.qs.length*100);
+  if(s.mode==='exam'){
+    s.qs.forEach(q=>S.data.answers.push({l:q.lid,ok:q.pick===q.a,ts:Date.now()}));
+    Object.entries(by).forEach(([lid,b])=>{const p=Math.round(b.ok/b.n*100);const o=S.data.lessonBest[lid];S.data.lessonBest[lid]=o==null?p:Math.round((o+p)/2)});
+    S.data.exams.unshift({subj:s.subj,ok:s.ok,n:s.qs.length,pct:s.pct,dur:s.dur,ts:Date.now(),by});S.data.exams=S.data.exams.slice(0,30);
+  } else {
+    const o=S.data.lessonBest[s.lid];S.data.lessonBest[s.lid]=o==null?s.pct:Math.max(o,s.pct);
+  }
+  touchStreak();saveData();render()
+}
+function answer(i){
+  const s=S.sess;if(!s||s.done)return;const q=s.qs[s.i];
+  if(s.mode==='quiz'){if(q.pick!=null)return;q.pick=i;S.data.answers.push({l:q.lid,ok:i===q.a,ts:Date.now()});saveData()}
+  else q.pick=i;
+  render()
+}
+function nextQ(){const s=S.sess;if(s.i<s.qs.length-1){s.i++;render()}else finishSession(false)}
+function labelFor(p){return p>=90?['ممتاز','g']:p>=75?['جيد جدًا','g']:p>=60?['جيد','y']:['محتاج مراجعة','r']}
+
+/* ---------- خطة المراجعة ---------- */
+function genPlan(examDate,hours,subs){
+  const g=S.user.grade;let n=daysUntil(examDate);if(n==null||n<1)n=7;n=Math.min(n,28);
+  const pool=LESSONS.filter(l=>l.g<=g&&(!subs.length||subs.includes(l.s)));
+  const ranked=pool.map(l=>{const p=lessonPct(l.id);return{l,w:p==null?0.6:(1-p/100)}}).sort((a,b)=>b.w-a.w).map(x=>x.l);
+  const per=Math.max(1,Math.min(5,Math.round(hours*60/40)));
+  const days=[];let k=0;
+  for(let d=0;d<n;d++){
+    const date=todayStr(new Date(Date.now()+d*864e5));const items=[];
+    const last=examDate&&d>=n-2&&n>=4;
+    if(last){const ss=(subs.length?subs:[...new Set(pool.map(l=>l.s))]).slice(0,per);ss.forEach(s=>items.push({t:'mock',s,done:false}))}
+    else for(let i=0;i<per&&ranked.length;i++){const l=ranked[k%ranked.length];k++;items.push({t:k>ranked.length?'review':'study',lid:l.id,done:false})}
+    days.push({date,items})
+  }
+  S.data.plan={created:Date.now(),examDate,hours,subs,days};saveData()
+}
+function planProgress(){const p=S.data.plan;if(!p)return 0;const all=p.days.flatMap(d=>d.items);return all.length?Math.round(all.filter(i=>i.done).length/all.length*100):0}
+const fmtDay=ds=>{const d=new Date(ds+'T12:00:00');return new Intl.DateTimeFormat('ar-EG',{weekday:'long',day:'numeric',month:'long'}).format(d)};
+
+/* ---------- العرض ---------- */
+const TABS=[['home','الرئيسية','🏠'],['chat','المساعد','💬'],['practice','التدريب','✏️'],['exams','الامتحانات','📝'],['plan','الخطة','🗓️'],['premium','الاشتراك','👑']];
+function render(){
+  const root=$('#app');
+  if(!S.user||S.showAuth==='onboard'){root.innerHTML=S.showAuth?authView():landing();bindAuth();return}
+  root.innerHTML=`<div class="shell"><header class="top"><div class="brandrow"><span class="lg">${LOGO}</span><b>متفوق</b></div>
+    <nav class="tabs" id="tabs">${TABS.map(([id,n,ic])=>`<button class="tab${S.tab===id?' on':''}" data-tab="${id}"><span>${ic}</span>${n}</button>`).join('')}</nav>
+    <div class="usr"><button class="avatar" data-act="menu" aria-label="الحساب">${esc(S.user.name.trim().charAt(0)||'م')}</button></div></header>
+    <main class="main">${view()}</main>
+    <footer class="foot"><div>متفوق للمذاكرة والتدريب فقط، ومش بيحل امتحانات رسمية.</div><div class="credit">${CREDIT}</div></footer></div><div class="toast" id="toast"></div>`;
+  const t=$('.tab.on');if(t&&t.scrollIntoView&&!render.once){render.once=1}
+  afterRender()
+}
+function view(){switch(S.tab){case'home':return homeView();case'chat':return chatView();case'practice':return practiceView();case'exams':return examsView();case'plan':return planView();case'premium':return premiumView()}return''}
+
+function landing(){
+  return`<div class="land"><header class="lhead"><div class="brandrow"><span class="lg big">${LOGO}</span><b>متفوق</b></div><div class="lbtns"><button class="btn ghost" data-act="login">دخول</button><button class="btn gold" data-act="signup">ابدأ مجانًا</button></div></header>
+  <section class="hero"><div class="chip gold">للثانوية العامة · أولى وتانية وتالتة</div>
+  <h1>ذاكر أذكى. <span class="gt">كُن المتفوق.</span></h1>
+  <p class="sub">مدرّس بالذكاء الاصطناعي بيشرحلك كل مادة بالعامية المصرية، وأسئلة بتتصحح فورًا، وامتحانات تجريبية بتقرير يقولك إنت ضعيف في إيه بالظبط.</p>
+  <div class="cta"><button class="btn gold lg" data-act="signup">أنشئ حسابك مجانًا</button><button class="btn ghost lg" data-act="login">عندي حساب</button></div>
+  <div class="trust"><span>✓ من غير بطاقة</span><span>✓ بالعامية المصرية</span><span>✓ شغال على الموبايل</span></div>
+  <div class="mock"><div class="mockbar"><i></i><i></i><i></i></div><div class="bub u">ايه الفرق بين السرعة والعجلة؟</div><div class="bub a">السرعة بتقولك الجسم بيقطع كام متر في الثانية، والعجلة بتقولك سرعته بتزيد أو بتقل قد إيه كل ثانية. تخيل عربية بتسرّع، سرعتها بتتغير، يبقى ليها عجلة. 🚗</div></div></section>
+  <section class="feats">${[['💬','مدرّس ذكي 24 ساعة','اسأل في أي مادة، واحصل على شرح خطوة بخطوة بأسلوب بسيط، مش نسخ من الكتاب.'],['✏️','تدريب بتصحيح فوري','أسئلة على كل درس، وكل غلطة ليها شرح، وتقدر تسأل المساعد عنها بضغطة.'],['📝','امتحانات تجريبية','بمؤقت وبنفس جو الامتحان، وتقرير بالنسبة ونقاط الضعف في الآخر.'],['🗓️','خطة مراجعة شخصية','قولنا ميعاد امتحانك وعدد ساعاتك، وهنرتبلك الأيام حسب مستواك.']].map(([i,t,d])=>`<div class="fcard"><div class="fi">${i}</div><h3>${t}</h3><p>${d}</p></div>`).join('')}</section>
+  <section class="subs"><h2>كل مواد الثانوي في مكان واحد</h2><div class="pills">${Object.values(SUBJECTS).map(s=>`<span class="pill">${s.ic} ${s.n}</span>`).join('')}${CHAT_ONLY.map(s=>`<span class="pill soft">${s.ic} ${s.n}</span>`).join('')}</div></section>
+  <section class="how"><h2>تبدأ في دقيقة</h2><div class="steps"><div><b>1</b><p>اعمل حساب واختار سنتك</p></div><div><b>2</b><p>اسأل أو ابدأ تدريب على درس</p></div><div><b>3</b><p>جرّب امتحان وشوف تقريرك</p></div></div><button class="btn gold lg" data-act="signup">يلا نبدأ</button></section>
+  <section class="honest"><h3>بصراحة</h3><p>المساعد ذكاء اصطناعي ممكن يغلط، فراجع الحلول الطويلة مع كتابك ومدرسك. متفوق للمذاكرة والتدريب فقط، ومش بيحل أو يسلّم امتحانات رسمية. الأسئلة التدريبية مكتوبة للتدريب العام ومش منسوخة من امتحانات الوزارة.</p></section>
+  <footer class="foot"><div class="credit">${CREDIT}</div></footer></div>`
+}
+function authView(){
+  const m=S.showAuth;
+  if(m==='onboard')return onboardView();
+  const su=m==='signup';
+  return`<div class="authwrap"><div class="authcard"><button class="back" data-act="landing">→ رجوع</button><div class="lg big c">${LOGO}</div><h2>${su?'أنشئ حسابك':'أهلاً بيك تاني'}</h2><p class="muted c">${su?'مجاني، وبياخد أقل من دقيقة.':'كمّل مذاكرتك من حيث وقفت.'}</p>
+  <div id="authForm">
+  ${su?`<label>اسمك<input id="f_name" placeholder="مثلًا: محمد" maxlength="40"></label>`:''}
+  <label>البريد الإلكتروني<input id="f_email" type="email" dir="ltr" placeholder="name@email.com" inputmode="email"></label>
+  <label>كلمة المرور<input id="f_pass" type="password" dir="ltr" placeholder="6 حروف على الأقل"></label>
+  ${su?`<div class="lbl">سنتك الدراسية</div><div class="grades" id="gradePick">${[1,2,3].map(g=>`<button type="button" class="gcard${(S.pickGrade||0)===g?' on':''}" data-grade="${g}"><b>${g==1?'أولى':g==2?'تانية':'تالتة'}</b><small>ثانوي</small></button>`).join('')}</div>`:''}
+  <div class="err" id="authErr"></div>
+  <button class="btn gold lg w" id="authGo" type="button" data-act="authgo">${su?'إنشاء الحساب':'دخول'}</button></div>
+  <p class="swap">${su?'عندك حساب؟ <a data-act="login">ادخل</a>':'مفيش حساب؟ <a data-act="signup">أنشئ حساب</a>'}</p>
+  ${store.persist?'':`<div class="note warn">المتصفح الحالي مش بيسمح بحفظ البيانات (زي معاينة الصفحة المضمّنة). الحساب هيشتغل في الجلسة دي بس. افتح الرابط في متصفح عادي أو من الملف المستقل عشان الحساب يتحفظ.</div>`}
+  <p class="tiny c">الحسابات والتقدم بتتحفظ على جهازك فقط في النسخة دي.</p></div></div>`
+}
+function onboardView(){
+  const sel=S.data.focus;
+  return`<div class="authwrap"><div class="authcard wide"><div class="lg big c">${LOGO}</div><h2>أهلاً يا ${esc(S.user.name.split(' ')[0])} 👋</h2><p class="muted c">${GRADES[S.user.grade]}. اختار المواد اللي عايز تركز عليها (تقدر تغيرها بعدين).</p>
+  <div class="chips" id="focusPick">${Object.entries(SUBJECTS).map(([id,s])=>`<button type="button" class="pillb${sel.includes(id)?' on':''}" data-focus="${id}">${s.ic} ${s.n}</button>`).join('')}</div>
+  <label>ميعاد امتحانك الجاي (اختياري)<input id="f_exam" type="date" dir="ltr" min="${todayStr()}" value="${S.data.examDate||''}"></label>
+  <button class="btn gold lg w" data-act="onbdone">يلا نبدأ</button><button class="btn ghost w" data-act="onbdone">تخطي</button></div></div>`
+}
+function homeView(){
+  const st=stats(),w=weakest(),n=daysUntil(S.data.examDate);
+  return`<section class="hello"><div><h2>أهلاً يا ${esc(S.user.name.split(' ')[0])} 👋</h2><p class="muted">${GRADES[S.user.grade]}${n!=null&&n>=0?` · فاضل ${n} يوم على امتحانك`:''}</p></div></section>
+  <section class="kpis"><div class="kpi"><b>${st.n}</b><span>سؤال اتحل</span></div><div class="kpi"><b>${st.n?st.acc+'%':'--'}</b><span>نسبة الدقة</span></div><div class="kpi"><b>${st.ex}</b><span>امتحان تجريبي</span></div><div class="kpi"><b>${st.streak}🔥</b><span>أيام متتالية</span></div></section>
+  <section class="next"><div><div class="chip">الخطوة الجاية ليك</div><h3>${subjIcon(w.s)} ${esc(w.t)}</h3><p class="muted">${subjName(w.s)} · ${lessonPct(w.id)==null?'لسه ماجرّبتش الدرس ده':'آخر نتيجة '+lessonPct(w.id)+'%، يستاهل مراجعة'}</p></div><div class="row"><button class="btn gold" data-start="${w.id}">ابدأ التدريب</button><button class="btn ghost" data-askl="${w.id}">اشرحلي الدرس</button></div></section>
+  <h3 class="sec">موادك</h3><section class="sgrid">${Object.entries(SUBJECTS).map(([id,s])=>`<button class="scard" data-subj="${id}" style="--c:${s.c}"><span class="si">${s.ic}</span><b>${s.n}</b><div class="bar"><i style="width:${subjPct(id)}%"></i></div><small>${subjPct(id)}% إنجاز</small></button>`).join('')}</section>
+  <section class="tips"><div class="tip"><b>💡 ضيفه لشاشة الموبايل</b><p>من قائمة المتصفح اختار "إضافة إلى الشاشة الرئيسية" وهيفتح زي أي تطبيق.</p>${window.__bip?'<button class="btn gold sm" data-act="install">تثبيت التطبيق</button>':''}</div>
+  <div class="tip"><b>👑 اشتراك متفوق</b><p>ادعم المنصة وخد المزايا المميزة أول بأول. التحويل من فودافون كاش أو إنستا باي.</p><button class="btn ghost sm" data-tab="premium">شوف التفاصيل</button></div></section>`
+}
+function chatView(){
+  const c=S.chat;const conv=currentConv();
+  const subs=[['all','عام','✨'],...Object.entries(SUBJECTS).map(([id,s])=>[id,s.n,s.ic]),...CHAT_ONLY.map(x=>[x.id,x.n,x.ic])];
+  const exs=(EXAMPLES[c.subj]||EXAMPLES.all);
+  const hist=S.data.convs.slice().sort((a,b)=>b.ts-a.ts);
+  return`<section class="chatwrap"><div class="chatbar"><div class="chips scroll" id="subjPick">${subs.map(([id,n,ic])=>`<button class="pillb${c.subj===id?' on':''}" data-csubj="${id}">${ic} ${n}</button>`).join('')}</div>
+  <div class="row"><button class="btn ghost sm" data-act="newchat">+ محادثة جديدة</button>${hist.length?`<select id="histSel" aria-label="المحادثات السابقة"><option value="">المحادثات السابقة (${hist.length})</option>${hist.map(h=>`<option value="${h.id}"${conv&&conv.id===h.id?' selected':''}>${esc(h.title.slice(0,40))}</option>`).join('')}</select>`:''}</div></div>
+  <div class="chatbox" id="chatbox">${conv&&conv.msgs.length?conv.msgs.map(msgHtml).join(''):`<div class="empty"><div class="lg big c">${LOGO}</div><h3>اسألني في أي حاجة في ${c.subj==='all'?'مذاكرتك':subjName(c.subj)}</h3><p class="muted">بشرحلك بالعامية خطوة بخطوة. جرّب واحد من دول:</p><div class="ex">${exs.map(e=>`<button class="exb" data-ex="${esc(e)}">${esc(e)}</button>`).join('')}</div></div>`}${c.busy?`<div class="msg a"><div class="av">${LOGO}</div><div class="bub a typing"><span class="dots"><i></i><i></i><i></i></span> <span id="stat">${esc(c.status||'بفكر…')}</span></div></div>`:''}</div>
+  <div class="composer" id="chatForm"><textarea id="chatIn" rows="1" placeholder="اكتب سؤالك هنا…" maxlength="2000"></textarea><button class="send" type="button" data-act="sendchat" id="sendBtn" aria-label="إرسال">${c.busy?'■':'➤'}</button></div>
+  <div class="tiny c" style="margin-top:8px">المساعد ممكن يغلط، راجع الحلول الطويلة. الردود الأولى ممكن تتأخر شوية لأنها على خدمات مجانية. ${CREDIT}.</div></section>`
+}
+function msgHtml(m){
+  if(m.r==='u')return`<div class="msg u"><div class="bub u">${esc(m.t).replace(/\n/g,'<br>')}</div></div>`;
+  return`<div class="msg a"><div class="av">${LOGO}</div><div class="bub a${m.err?' err':''}">${md(m.t)}${m.p?`<div class="via">${m.p==='poll'?'⚡ الشبكة 1':'🌐 الشبكة 2 (أبطأ)'}</div>`:''}</div></div>`
+}
+function currentConv(){return S.data.convs.find(c=>c.id===S.chat.conv)||null}
+async function sendChat(text,subj){
+  text=(text||'').trim();if(!text||S.chat.busy)return;
+  let conv=currentConv();
+  if(!conv){conv={id:'c'+Date.now(),subj:subj||S.chat.subj,title:text.slice(0,40),msgs:[],ts:Date.now()};S.data.convs.push(conv);S.chat.conv=conv.id}
+  conv.msgs.push({r:'u',t:text});conv.ts=Date.now();touchStreak();saveData();
+  if(CHEAT_RX.test(text)){conv.msgs.push({r:'a',t:CHEAT_REPLY});saveData();render();return scrollChat()}
+  S.chat.busy=true;S.chat.status='بفكر…';render();scrollChat();
+  const ctl=new AbortController();S.chat.ctl=ctl;
+  const msgs=conv.msgs.filter(m=>!m.err).slice(-8).map(m=>({role:m.r==='u'?'user':'assistant',content:m.t}));
+  try{
+    const r=await askAI(msgs,conv.subj,ctl.signal,t=>{S.chat.status=t;const el=$('#stat');if(el)el.textContent=t});
+    conv.msgs.push({r:'a',t:r.text,p:r.via})
+  }catch(e){if(e.name==='AbortError')conv.msgs.push({r:'a',t:'اتوقف الرد.',err:1});else conv.msgs.push({r:'a',t:e.message,err:1})}
+  S.chat.busy=false;S.chat.ctl=null;saveData();if(S.tab==='chat')render();scrollChat()
+}
+function scrollChat(){const b=$('#chatbox');if(b)b.scrollTop=b.scrollHeight}
+function practiceView(){
+  const s=S.sess;if(s&&s.mode==='quiz')return s.done?reportView(s):quizView(s);
+  const g=S.user.grade;
+  return`<h2 class="h">التدريب على الدروس</h2><p class="muted">اختار درس وحل أسئلته مع تصحيح فوري وشرح لكل إجابة.</p>${Object.entries(SUBJECTS).map(([id,sb])=>`<div class="subjblock"><h3 style="color:${sb.c}">${sb.ic} ${sb.n}</h3><div class="lgrid">${LESSONS.filter(l=>l.s===id).map(l=>{const p=lessonPct(l.id);return`<button class="lcard${l.g===g?' mine':''}" data-start="${l.id}"><div class="lt">${esc(l.t)}</div><div class="lm"><span class="chip sm">${l.g==1?'أولى':l.g==2?'تانية':'تالتة'} ثانوي</span><span>${l.qs.length} أسئلة</span></div><div class="bar"><i style="width:${p||0}%"></i></div><small>${p==null?'لسه ماجرّبتش':'أفضل نتيجة '+p+'%'}</small></button>`}).join('')}</div></div>`).join('')}
+  <div class="note">${CHAT_ONLY.map(x=>x.ic+' '+x.n).join(' · ')}: أسئلة التدريب لسه جاية، لكن المساعد متاح فيها من تبويب "المساعد".</div>
+  <div class="note soft">بنك الأسئلة في النسخة دي بيغطي أساسيات كل مادة وبيتوسع. مش بديل لكتاب المدرسة.</div>`
+}
+function quizView(s){
+  const q=s.qs[s.i];const l=lessonById(s.lid);const ans=q.pick!=null;
+  return`<div class="qwrap"><div class="qhead"><button class="back" data-act="quit">→ خروج</button><div><b>${subjIcon(s.subj)} ${esc(l.t)}</b></div><span class="chip" dir="ltr">${s.i+1} / ${s.qs.length}</span></div><div class="prog"><i style="width:${(s.i+(ans?1:0))/s.qs.length*100}%"></i></div>
+  <div class="qcard"><h3>${esc(q.q)}</h3><div class="opts">${q.o.map((o,i)=>`<button class="opt${ans?(i===q.a?' right':(i===q.pick?' wrong':'')):''}" data-ans="${i}" ${ans?'disabled':''}><span class="ol">${'أبجد'[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+  ${ans?`<div class="fb ${q.pick===q.a?'ok':'no'}"><b>${q.pick===q.a?'إجابة صحيحة 🎉':'إجابة غلط، الصح: '+esc(q.o[q.a])}</b><p>${esc(q.e)}</p><div class="row">${q.pick!==q.a?`<button class="btn ghost sm" data-askq="${s.i}">اسأل المساعد عن الغلطة</button>`:''}<button class="btn gold sm" data-act="next">${s.i<s.qs.length-1?'السؤال التالي':'شوف النتيجة'}</button></div></div>`:''}</div></div>`
+}
+function reportView(s){
+  const [lab,cl]=labelFor(s.pct);const wrong=s.qs.filter(q=>q.pick!==q.a);const ex=s.mode==='exam';
+  return`<div class="report"><div class="rhead"><div class="ring ${cl}" style="--p:${s.pct}"><b>${s.pct}%</b></div><div><h2>${ex?'تقرير الامتحان التجريبي':'نتيجة التدريب'}</h2><span class="chip ${cl}">${lab}</span><p class="muted">${s.ok} صح من ${s.qs.length}${s.dur?` · ${fmtT(s.dur)}`:''}${s.timeout?' · انتهى الوقت':''}</p></div></div>
+  ${ex?'<div class="note soft">ده امتحان تجريبي للتدريب، مش امتحان رسمي ولا بيتحسب لك في أي حاجة.</div>':''}
+  <h3 class="sec">أداءك في كل درس</h3>${Object.entries(s.by).map(([lid,b])=>{const p=Math.round(b.ok/b.n*100);return`<div class="lrow"><span>${esc(lessonById(lid).t)}</span><div class="bar"><i class="${p<60?'r':p<75?'y':'g'}" style="width:${p}%"></i></div><b dir="ltr">${b.ok}/${b.n}</b></div>`}).join('')}
+  <h3 class="sec">${wrong.length?'راجع الأخطاء':'مفيش أخطاء، شغل ممتاز!'}</h3>${wrong.map((q,i)=>`<div class="wrongc"><b>${esc(q.q)}</b><p>إجابتك: <span class="bad">${q.pick==null?'لم تجب':esc(q.o[q.pick])}</span> · الصح: <span class="good">${esc(q.o[q.a])}</span></p><p class="muted">${esc(q.e)}</p><button class="btn ghost sm" data-askw="${s.qs.indexOf(q)}">اشرحلي بالتفصيل</button></div>`).join('')}
+  <div class="row mt"><button class="btn gold" data-act="${ex?'exlist':'retry'}">${ex?'امتحان جديد':'حاول تاني'}</button><button class="btn ghost" data-act="quit">رجوع</button></div></div>`
+}
+function examsView(){
+  const s=S.sess;if(s&&s.mode==='exam')return s.done?reportView(s):examRun(s);
+  const g=S.user.grade;
+  return`<h2 class="h">امتحانات تجريبية</h2><p class="muted">بمؤقت من غير تصحيح أثناء الحل، وتقرير كامل في الآخر. الأسئلة من الدروس لحد ${GRADES[g]}.</p><div class="lgrid">${Object.entries(SUBJECTS).map(([id,sb])=>{const pool=LESSONS.filter(l=>l.s===id&&l.g<=g).reduce((a,l)=>a+l.qs.length,0);const n=Math.min(10,pool);return`<div class="lcard exc" style="--c:${sb.c}"><div class="lt">${sb.ic} ${sb.n}</div><div class="lm"><span>${n} أسئلة</span><span>${fmtT(n*90)} دقيقة</span></div><button class="btn gold sm" data-exam="${id}">ابدأ الامتحان</button></div>`}).join('')}</div>
+  ${S.data.exams.length?`<h3 class="sec">آخر امتحاناتك</h3>${S.data.exams.slice(0,6).map(e=>{const [lab,cl]=labelFor(e.pct);return`<div class="hrow"><span>${subjIcon(e.subj)} ${subjName(e.subj)}</span><span class="chip ${cl}">${e.pct}% · ${lab}</span><small>${new Date(e.ts).toLocaleDateString('ar-EG')}</small></div>`}).join('')}`:''}`
+}
+function examRun(s){
+  const q=s.qs[s.i];const left=Math.max(0,s.limit-Math.floor((Date.now()-s.t0)/1000));
+  return`<div class="qwrap"><div class="qhead"><button class="back" data-act="quitex">→ إنهاء</button><b>${subjIcon(s.subj)} امتحان ${subjName(s.subj)}</b><span class="timer" id="timer">${fmtT(left)}</span></div>
+  <div class="dots2">${s.qs.map((x,i)=>`<button class="dd${i===s.i?' cur':''}${x.pick!=null?' done':''}" data-go="${i}">${i+1}</button>`).join('')}</div>
+  <div class="qcard"><h3>${esc(q.q)}</h3><div class="opts">${q.o.map((o,i)=>`<button class="opt${q.pick===i?' sel':''}" data-ans="${i}"><span class="ol">${'أبجد'[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+  <div class="row mt">${s.i>0?'<button class="btn ghost sm" data-act="prev">السابق</button>':''}${s.i<s.qs.length-1?'<button class="btn gold sm" data-act="next">التالي</button>':'<button class="btn gold sm" data-act="finish">تسليم وشوف النتيجة</button>'}</div></div></div>`
+}
+function planView(){
+  const p=S.data.plan;
+  const form=`<div class="card"><h3>${p?'عدّل خطتك':'اعمل خطة مراجعة'}</h3><div class="fgrid"><label>ميعاد الامتحان<input id="p_date" type="date" dir="ltr" min="${todayStr()}" value="${S.data.examDate||''}"></label><label>ساعات المذاكرة في اليوم<select id="p_hours">${[1,2,3,4,5].map(h=>`<option value="${h}"${(p?p.hours:2)===h?' selected':''}>${h} ${h<3?'ساعة':'ساعات'}</option>`).join('')}</select></label></div><div class="lbl">المواد</div><div class="chips" id="p_subs">${Object.entries(SUBJECTS).map(([id,s])=>`<button type="button" class="pillb${(p?p.subs:S.data.focus).includes(id)?' on':''}" data-psub="${id}">${s.ic} ${s.n}</button>`).join('')}</div><button class="btn gold w mt" data-act="genplan">${p?'أعد إنشاء الخطة':'أنشئ الخطة'}</button><p class="tiny">الخطة بتبدأ بالدروس الأضعف عندك حسب تدريباتك، وآخر يومين مخصصين لامتحانات تجريبية.</p></div>`;
+  if(!p)return`<h2 class="h">خطة المراجعة</h2><p class="muted">قولنا ميعاد امتحانك وإحنا نرتبلك الأيام.</p>${form}`;
+  const pr=planProgress();
+  return`<h2 class="h">خطة المراجعة</h2><div class="card"><div class="lrow"><span>التقدم</span><div class="bar"><i class="g" style="width:${pr}%"></i></div><b>${pr}%</b></div></div>
+  ${p.days.map((d,di)=>`<div class="day${d.date===todayStr()?' today':''}"><div class="dh"><b>${fmtDay(d.date)}</b>${d.date===todayStr()?'<span class="chip gold sm">النهارده</span>':''}</div>${d.items.map((it,ii)=>`<div class="pi${it.done?' done':''}"><button class="ck" data-pk="${di}:${ii}" aria-label="تم">${it.done?'✓':''}</button><div class="pt">${it.t==='mock'?`📝 امتحان تجريبي في ${subjName(it.s)}`:`${subjIcon(lessonById(it.lid).s)} ${it.t==='review'?'مراجعة: ':'ذاكر: '}${esc(lessonById(it.lid).t)}`}</div>${it.t==='mock'?`<button class="btn ghost sm" data-exam="${it.s}">ابدأ</button>`:`<button class="btn ghost sm" data-start="${it.lid}">تدريب</button>`}</div>`).join('')}</div>`).join('')}
+  <div style="height:16px"></div>${form}`
+}
+function premiumView(){
+  const pend=S.data.premium.pending;
+  const msg=encodeURIComponent(`مرحبًا، أنا ${S.user.name}، حوّلت اشتراك متفوق وده إيصال التحويل. بريدي المسجّل: ${S.user.email}`);
+  return`<div class="prem"><div class="chip gold">الاشتراك</div><h2 class="h">اشتراك متفوق</h2><p class="muted">النسخة التجريبية الحالية مفتوحة لكل الطلبة. الاشتراك بيدعم المنصة، وبيفتحلك المزايا المميزة أول بأول لما تتفعل.</p>
+  <div class="plans"><div class="plan"><h3>شهري</h3><div class="pr"><b>${PRICE_M}</b> جنيه / شهر</div><ul><li>المساعد الذكي في كل المواد</li><li>الامتحانات التجريبية والتقارير</li><li>خطة المراجعة الشخصية</li></ul></div>
+  <div class="plan best"><div class="ribbon">الأوفر</div><h3>ترم كامل</h3><div class="pr"><b>${PRICE_T}</b> جنيه / 4 شهور</div><ul><li>كل مزايا الشهري</li><li>وفّر ${PRICE_M*4-PRICE_T} جنيه</li></ul></div></div>
+  <p class="tiny">الأسعار تجريبية وممكن تتغير قبل الإطلاق الرسمي.</p>
+  <div class="card"><h3>إزاي تشترك؟ (تحويل يدوي)</h3><ol class="how2"><li>افتح تطبيق <b>فودافون كاش</b> أو <b>إنستا باي</b> (IPN) على موبايلك.</li><li>حوّل المبلغ المناسب للرقم ده:<div class="wallet"><b dir="ltr" id="wnum">${WALLET}</b><button class="btn gold sm" data-act="copyw">نسخ الرقم</button></div></li><li>صوّر إيصال التحويل (لقطة شاشة) واتأكد إن الرقم والمبلغ واضحين.</li><li>ابعت صورة الإيصال على واتساب مع اسمك وبريدك المسجّل:<div class="row mt"><a class="btn gold" target="_blank" rel="noopener" href="https://wa.me/2${WALLET}?text=${msg}">ابعت الإيصال على واتساب</a></div></li><li>بعد مراجعة التحويل بيتم تفعيل اشتراكك على بريدك المسجّل.</li></ol>
+  <div class="note warn">التفعيل بيتم يدويًا بعد مراجعة الإيصال، مش فوري. ممنوع تبعت أي كلمة سر أو رقم كارت أو كود تحقق لأي حد. الرقم الوحيد المعتمد لاستقبال الاشتراك هو الظاهر في الصفحة دي.</div>
+  <div class="row mt"><button class="btn ${pend?'ghost':'gold'}" data-act="paid">${pend?'✓ سجّلت إني بعتّ التحويل (إلغاء)':'أنا بعتّ التحويل'}</button></div>${pend?'<p class="tiny">اتسجّل على جهازك إنك بعتّ التحويل. التفعيل لسه بعد مراجعة الإيصال.</p>':''}</div>
+  <div class="card"><h3>أسئلة سريعة</h3><details><summary>هل الدفع أونلاين بالكارت؟</summary><p>لا، النسخة دي بتعتمد على التحويل اليدوي فقط.</p></details><details><summary>هل بخسر حاجة لو ماشتركتش؟</summary><p>لا، النسخة المجانية الحالية متاحة بالكامل.</p></details><details><summary>هل أقدر أسترد فلوسي؟</summary><p>اتواصل على واتساب على نفس الرقم وهنراجع طلبك.</p></details></div></div>`
+}
+function menuView(){
+  return`<div class="modal" id="menu"><div class="mcard"><h3>${esc(S.user.name)}</h3><p class="muted">${esc(S.user.email)}<br>${GRADES[S.user.grade]}</p><label>غيّر السنة<select id="gsel">${[1,2,3].map(g=>`<option value="${g}"${S.user.grade===g?' selected':''}>${GRADES[g]}</option>`).join('')}</select></label><div class="row mt"><button class="btn ghost" data-act="logout">تسجيل خروج</button><button class="btn ghost" data-act="closemenu">إغلاق</button></div><p class="tiny c">${CREDIT}</p></div></div>`
+}
+
+/* ---------- ربط الأحداث ---------- */
+function afterRender(){
+  const b=$('#chatbox');if(b)b.scrollTop=b.scrollHeight;
+  const t=$('#tabs');if(t){const on=t.querySelector('.on');if(on&&t.scrollTo)t.scrollTo({left:on.offsetLeft-t.clientWidth/2+on.clientWidth/2,behavior:'auto'})}
+  const ta=$('#chatIn');if(ta){ta.addEventListener('input',()=>{ta.style.height='auto';ta.style.height=Math.min(140,ta.scrollHeight)+'px'});ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();doSend()}})}
+  
+  const h=$('#histSel');if(h)h.addEventListener('change',()=>{if(h.value){S.chat.conv=h.value;const c=currentConv();if(c)S.chat.subj=c.subj;render()}});
+}
+function doSend(){const ta=$('#chatIn');if(!ta)return;const v=ta.value;ta.value='';sendChat(v)}
+function bindAuth(){
+  const f=$('#authForm');if(f)f.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();submitAuth()}});
+}
+async function submitAuth(){
+  const su=S.showAuth==='signup';const err=$('#authErr');const em=$('#f_email').value.trim().toLowerCase(),pw=$('#f_pass').value;const name=su?$('#f_name').value.trim():'';
+  const bad=m=>{err.textContent=m};
+  if(su&&name.length<2)return bad('اكتب اسمك.');
+  if(!/^\S+@\S+\.\S+$/.test(em))return bad('اكتب بريد إلكتروني صحيح.');
+  if(pw.length<6)return bad('كلمة المرور لازم تكون 6 حروف على الأقل.');
+  const us=users();
+  if(su){
+    if(!S.pickGrade)return bad('اختار سنتك الدراسية.');
+    if(us.find(u=>u.email===em))return bad('البريد ده مسجّل قبل كده. جرّب تدخل.');
+    const salt=Math.random().toString(36).slice(2);const h=await sha(pw,salt);
+    const u={name,email:em,grade:S.pickGrade,salt,h};us.push(u);saveUsers(us);
+    S.user=u;S.data=blankData();saveData();jset('mt_session',em);S.showAuth='onboard';render()
+  } else {
+    const u=us.find(x=>x.email===em);if(!u)return bad('البريد ده مش مسجّل. أنشئ حساب جديد.');
+    if(await sha(pw,u.salt)!==u.h)return bad('كلمة المرور غلط.');
+    S.user=u;S.data=Object.assign(blankData(),jget(dkey(em),{}));jset('mt_session',em);S.showAuth=null;S.tab='home';render()
+  }
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-act],[data-tab],[data-grade],[data-focus],[data-start],[data-subj],[data-csubj],[data-ex],[data-ans],[data-exam],[data-go],[data-psub],[data-pk],[data-askl],[data-askq],[data-askw]');if(!t)return;
+  const d=t.dataset;
+  if(d.grade){S.pickGrade=+d.grade;document.querySelectorAll('.gcard').forEach(x=>x.classList.toggle('on',x===t));return}
+  if(d.focus){const a=S.data.focus,i=a.indexOf(d.focus);i<0?a.push(d.focus):a.splice(i,1);t.classList.toggle('on');return}
+  if(d.psub){t.classList.toggle('on');return}
+  if(d.tab){S.tab=d.tab;render();return}
+  if(d.start){startQuiz(d.start);return}
+  if(d.subj){S.tab='chat';S.chat.subj=d.subj;S.chat.conv=null;render();return}
+  if(d.csubj){S.chat.subj=d.csubj;if(currentConv()&&currentConv().subj!==d.csubj)S.chat.conv=null;render();return}
+  if(d.ex){sendChat(d.ex);return}
+  if(d.ans!=null){answer(+d.ans);return}
+  if(d.exam){startExam(d.exam,10);return}
+  if(d.go!=null){S.sess.i=+d.go;render();return}
+  if(d.pk){const [a,b]=d.pk.split(':').map(Number);const it=S.data.plan.days[a].items[b];it.done=!it.done;saveData();render();return}
+  if(d.askl){const l=lessonById(d.askl);S.tab='chat';S.chat.subj=l.s;S.chat.conv=null;render();sendChat(`اشرحلي درس "${l.t}" في ${subjName(l.s)} بشكل مبسط مع مثال.`);return}
+  if(d.askq!=null){const q=S.sess.qs[+d.askq];S.tab='chat';S.chat.subj=S.sess.subj;S.chat.conv=null;S.sess=null;render();sendChat(`جاوبت غلط على السؤال ده وعايز أفهم ليه: "${q.q}" الاختيارات: ${q.o.join(' | ')}. الإجابة الصحيحة: ${q.o[q.a]}. اشرحلي الفكرة بالتفصيل.`);return}
+  if(d.askw!=null){const s=S.sess;const q=s.qs[+d.askw];const sj=s.subj;S.tab='chat';S.chat.subj=sj;S.chat.conv=null;S.sess=null;render();sendChat(`اشرحلي بالتفصيل السؤال ده: "${q.q}" الاختيارات: ${q.o.join(' | ')}. الإجابة الصحيحة: ${q.o[q.a]}.`);return}
+  const a=d.act;
+  switch(a){
+    case'signup':case'login':S.showAuth=a;render();break;
+    case'landing':S.showAuth=null;render();break;
+    case'onbdone':{const x=$('#f_exam');if(x)S.data.examDate=x.value;saveData();S.showAuth=null;S.tab='home';render();break}
+    case'menu':{document.body.insertAdjacentHTML('beforeend',menuView());const g=$('#gsel');g.addEventListener('change',()=>{S.user.grade=+g.value;const us=users();const u=us.find(x=>x.email===S.user.email);if(u){u.grade=S.user.grade;saveUsers(us)}$('#menu').remove();render();toast('اتغيرت السنة الدراسية')});break}
+    case'closemenu':$('#menu').remove();break;
+    case'logout':$('#menu')&&$('#menu').remove();store.removeItem('mt_session');S.user=null;S.data=null;S.sess=null;S.showAuth=null;S.chat={subj:'all',conv:null,busy:false,ctl:null};render();break;
+    case'authgo':submitAuth();break;
+    case'sendchat':if(S.chat.busy&&S.chat.ctl)S.chat.ctl.abort();else doSend();break;
+    case'newchat':S.chat.conv=null;render();break;
+    case'next':nextQ();break;
+    case'prev':if(S.sess.i>0){S.sess.i--;render()}break;
+    case'finish':finishSession(false);break;
+    case'quit':S.sess=null;render();break;
+    case'quitex':if(S.sess&&!S.sess.done)finishSession(false);else{S.sess=null;render()}break;
+    case'retry':startQuiz(S.sess.lid);break;
+    case'exlist':S.sess=null;render();break;
+    case'genplan':{const dt=$('#p_date').value;const hr=+$('#p_hours').value;const subs=[...document.querySelectorAll('#p_subs .on')].map(x=>x.dataset.psub);S.data.examDate=dt;genPlan(dt,hr,subs);render();break}
+    case'copyw':copyText(WALLET).then(ok=>toast(ok?'اتنسخ الرقم':'انسخ الرقم يدويًا: '+WALLET));break;
+    case'paid':S.data.premium.pending=!S.data.premium.pending;S.data.premium.ts=Date.now();saveData();render();break;
+    case'install':if(window.__bip){window.__bip.prompt();window.__bip=null}break;
+  }
+});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.__bip=e});
+
+/* ---------- بدء التشغيل ---------- */
+(function boot(){
+  try{
+    const em=jget('mt_session',null);
+    if(em){const u=users().find(x=>x.email===em);if(u){S.user=u;S.data=Object.assign(blankData(),jget(dkey(em),{}))}}
+  }catch(e){}
+  render();
+  window.__S=S;window.__sendChat=sendChat;
+})();
+</script></body></html>
